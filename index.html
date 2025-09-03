@@ -1,0 +1,159 @@
+<!--
+  Single-file personal profile
+
+  How to modify:
+  - Replace "Your Name" (search for the text) with your real name.
+  - Replace avatar image at `assets/avatar.svg` (or swap the <img> to your photo path).
+  - Update CSS variables in the <style> :root block to change colors (--bg, --text, --accent, etc.).
+  - Edit project cards in the "Selected Work" section; replace images in `assets/`.
+  - Update contact email in the Contact section.
+  - This page intentionally contains no JavaScript. Keep edits to HTML/CSS for maximum compatibility.
+-->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Your Name — Professional Profile</title>
+  <meta name="description" content="Professional profile of Your Name — developer and designer.">
+  <style>
+    /*
+      Style notes:
+      - Change the site colors by editing the CSS variables below in :root.
+        --bg     : page background
+        --text   : main text color
+        --muted  : secondary / muted text
+        --accent : primary accent (buttons, links)
+        --card   : card / panel background
+      - Adjust spacing by editing .wrap padding and section paddings.
+      - For dark mode, add a .dark class on <html> and override variables.
+    */
+    :root{--bg:#ffffff;--text:#0f1720;--muted:#6b7280;--accent:#0ea5a9;--card:#f8fafc}
+    *{box-sizing:border-box}html,body{height:100%}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased}
+    .wrap{max-width:920px;margin:0 auto;padding:28px}
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 0;border-bottom:1px solid #eef2f5}
+    .brand{font-weight:700;letter-spacing:0.3px}
+    nav a{margin-left:16px;color:var(--muted);text-decoration:none;font-size:0.95rem}
+    .hero{padding:48px 0}
+    h1{margin:0 0 8px;font-size:1.6rem}
+    .lead{color:var(--muted);max-width:58ch;margin:6px 0 18px}
+    .btn{display:inline-block;padding:8px 14px;border-radius:8px;background:var(--accent);color:#fff;text-decoration:none}
+    .muted{color:var(--muted)}
+    section{padding:28px 0;border-bottom:1px solid #f1f5f9}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+    .card{background:var(--card);padding:14px;border-radius:8px}
+    footer{padding:18px 0;text-align:center;color:var(--muted);font-size:0.9rem}
+    @media (max-width:680px){.wrap{padding:16px}.hero{padding:28px 0}nav a{margin-left:8px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div style="display:flex;align-items:center;gap:12px">
+        <!-- Avatar: replace the `src` with your photo (square image recommended) -->
+        <img src="https://file+.vscode-resource.vscode-cdn.net/Users/j.yonzon/Downloads/website/assets/joe.jpg?version%3D1755658641585" alt="Avatar" width="64" height="64" style="border-radius:12px;flex:0 0 64px;object-fit:cover"/>
+        <div>
+          <!-- Brand: your display name -->
+          <div class="brand">Joemarie C. Yonzon</div>
+          <div class="muted" style="font-size:0.9rem">Developer • Designer • Problem-solver</div>
+        </div>
+      </div>
+      <nav aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <h1>Hi — I'm Joemarie C. Yonzon</h1>
+        <p class="lead">I design and build fast, accessible, and maintainable applications. I care about clean UX, reliable engineering, and measurable impact.</p>
+        <p><a class="btn" href="#contact">🤯Get in touch😇</a></p>
+      </section>
+      <style>
+        body {
+          font-family: Arial, sans-serif;
+          text-align: center;
+          margin-top: 100px;
+          background: #f0f0f0;
+        }
+    
+        .btn {
+          display: inline-block;
+          padding: 14px 28px;
+          color: white;
+          text-decoration: none;
+          font-size: 18px;
+          font-weight: bold;
+          border-radius: 50px;
+          background: linear-gradient(270deg, #84ff41, #ff2bfb, #1effda, #eeff00);
+          background-size: 400% 400%;
+          animation: gradientMove 6s ease infinite;
+          transition: transform 0.3s ease;
+          box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+    
+        .btn:hover {
+          transform: scale(1.1); /* Zoom effect */
+          box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+        }
+    
+        @keyframes gradientMove {
+          0% { background-position: 0% 50%; }
+          50% { background-position: 100% 50%; }
+          100% { background-position: 0% 50%; }
+        }
+    
+        /* Contact section for testing */
+        #contact {
+          margin-top: 100px;
+          padding: 40px;
+          background: white;
+          border-radius: 10px;
+          box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+          display: inline-block;
+        }
+      </style>
+  <!-- About: update this section with a short bio, location, and interests -->
+  <section id="about">
+        <h2>About</h2>
+        <p>I am a software engineer with experience in web and native applications. I focus on delivering pleasant user experiences while keeping code simple and testable. My strengths include system design, front-end engineering, and collaboration with cross-functional teams.</p>
+        <ul class="muted" style="padding-left:1rem;margin-top:12px">
+          <li>Location: Surallah, South Cotabato</li>
+          <li>Availability: Open to opportunities</li>
+          <li>Interests: Performance, accessibility, design systems</li>
+        </ul>
+      </section>
+
+  <!-- Selected Work: duplicate .card blocks to add projects. Replace images in assets/ -->
+  <section id="work">
+        <h2>Selected Work</h2>
+        <div class="grid">
+          <article class="card">
+            <img src="https://file+.vscode-resource.vscode-cdn.net/Users/j.yonzon/Downloads/website/assets/joe.jpeg?version%3D1755659300219" alt="Project 1" style="width:100%;height:140px;object-fit:cover;border-radius:8px;margin-bottom:10px"/>
+            <h3 style="margin-top:0">Droptreds</h3>
+            <p class="muted">Looking for a winning product for your dropshiping store?Now look no futher than Dorp Trends! This tool has a rich database of products that have proven to be winners time and time again. Just enter your criteria and Droptrends Site will do the rest.</p>
+          </article>
+          <article class="card">
+            <img src="https://file+.vscode-resource.vscode-cdn.net/Users/j.yonzon/Downloads/website/assets/je.jpeg?version%3D1755660111340" alt="Project 2" style="width:100%;height:140px;object-fit:cover;border-radius:8px;margin-bottom:10px"/>
+            <h3 style="margin-top:0">FreeShipping</h3>
+            <p class="muted">Free shipping attracts more customers to your online store. Here are the best ways free shipping can work for your small business.</p>
+          </article>
+        </div>
+      </section>
+
+  <!-- Contact: set your email and links here -->
+  <section id="contact">
+        <h2>Contact</h2>
+        <p class="muted">Interested in working together? Click Here <a href="mailto:joeyonzon12@gmail.com">joeyonzon12@gmail.com"</a> or connect on <a href="#">LinkedIn</a>.</p>
+      </section>
+    </main>
+
+    <footer>
+      <!-- Footer: update year/name if desired -->
+      &copy; <!-- -->2025 Joemarie C. Yonzon — Built with clarity.
+    </footer>
+  </div>
+</body>
+</html>
